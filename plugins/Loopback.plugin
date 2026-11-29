@@ -1,0 +1,10 @@
+#!name = SideStore Loopback
+#!desc = 用 Loon 替代 LocalDevVPN，实现 10.7.0.1 回环（SideStore/StikDebug/虚拟定位）。需 Loon 3.5.3(1007)+，启用后断开重连 VPN。
+#!loon_version = 3.5.3(1007)
+
+[General]
+ipv6-vif = off
+include-tun = 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
